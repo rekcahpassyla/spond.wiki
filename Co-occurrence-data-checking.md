@@ -1,3 +1,5 @@
+## OpenImage
+
 The co-occurrence matrices generated from OpenImage were generated from the following:
 
 http://storage.googleapis.com/openimages/web/download.html
@@ -9,3 +11,11 @@ http://storage.googleapis.com/openimages/web/download.html
 Some notes about this data
 * The tagging is not infallible. For example, images containing "Tortoise" are also tagged as "Sea Turtle". They are not the same animal.
 * Example of such an image -  https://farm2.staticflickr.com/241/517653917_bdd23a0357_o.jpg
+
+## Audioset
+
+
+
+## Wiki words
+* The wiki words embeddings were run from the `text8` file from the original Pytorch implementation page: https://nlpython.com/implementing-glove-model-with-pytorch/
+* The co-occurrence matrix is fast to calculate and so is done inline
